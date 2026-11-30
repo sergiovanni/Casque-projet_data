@@ -37,10 +37,13 @@ app = FastAPI(
     version="3.0.0",
 )
 
-# Le front tourne sur http://localhost:<port> pendant le hackathon
+# CORS : seul un front lancé sur la machine locale peut appeler l'API.
+# - http://localhost:<port> ou http://127.0.0.1:<port> (n'importe quel port)
+# - "null" : origine envoyée par le navigateur quand on ouvre index.html
+#   en double-clic (file://)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],   # pour le hackathon ; à restreindre en production
+    allow_origin_regex=r"^(https?://(localhost|127\.0\.0\.1)(:\d+)?|null)$",
     allow_methods=["*"],
     allow_headers=["*"],
 )
