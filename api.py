@@ -37,12 +37,16 @@ app = FastAPI(
     version="3.0.0",
 )
 
-# CORS : seul un front lancé sur la machine locale peut appeler l'API.
+# CORS : origines autorisées à appeler l'API depuis un navigateur.
+# Toujours acceptées :
 # - http://localhost:<port> ou http://127.0.0.1:<port> (n'importe quel port)
 # - "null" : origine envoyée par le navigateur quand on ouvre index.html
 #   en double-clic (file://)
+# En plus : les adresses listées dans la variable d'environnement CORS_ORIGINS
+# (voir config.py), par exemple le front déployé.
 app.add_middleware(
     CORSMiddleware,
+    allow_origins=config.CORS_ORIGINS,
     allow_origin_regex=r"^(https?://(localhost|127\.0\.0\.1)(:\d+)?|null)$",
     allow_methods=["*"],
     allow_headers=["*"],

@@ -29,5 +29,10 @@ MAX_CONTEXT_CHARS = int(os.getenv("MAX_CONTEXT_CHARS", "7000"))  # budget de tex
 TWIN_EXCHANGES = int(os.getenv("TWIN_EXCHANGES", "8"))  # derniers échanges envoyés au LLM pendant une simulation
 ASK_HISTORY = int(os.getenv("ASK_HISTORY", "6"))  # derniers messages de l'historique du chat Assistant
 
+# CORS : origines autorisées EN PLUS de localhost / 127.0.0.1 (toujours acceptés).
+# Liste séparée par des virgules, par exemple l'adresse du front déployé :
+#   CORS_ORIGINS="https://copilot.exemple.fr,https://autre-front.fr"
+CORS_ORIGINS = [o.strip() for o in os.getenv("CORS_ORIGINS", "").split(",") if o.strip()]
+
 # Alertes de veille (créées depuis l'application)
 ALERTS_PATH = Path(os.getenv("ALERTS_PATH", BASE_DIR / "alerts.json"))
