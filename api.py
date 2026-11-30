@@ -13,6 +13,7 @@ Swagger : http://localhost:8000/docs
 import json
 import re
 import tempfile
+import time
 import uuid
 from datetime import datetime
 from typing import Literal
@@ -326,9 +327,36 @@ def search(req: AskRequest):
     return collect_sources(req.question, req.entreprise_id, req.top_k)
 
 
+def log_session(entree: dict) -> None:
+    """Ajoute une ligne JSON au journal du test utilisateur (logs/sessions.jsonl).
+    Un problème d'écriture ne doit jamais empêcher de répondre au commercial : on l'ignore."""
+    try:
+        config.LOGS_PATH.parent.mkdir(parents=True, exist_ok=True)
+        with config.LOGS_PATH.open("a", encoding="utf-8") as fichier:
+            fichier.write(json.dumps(entree, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
 @app.post("/ask", response_model=AskResponse, tags=["assistant"])
 def ask(req: AskRequest):
     """**Mode Assistant** : préparer un RDV, répondre en direct, piloter, prospecter. Avec `entreprise_id`, la recherche est filtrée."""
+    debut = time.perf_counter()
+    entree = {"date": datetime.now().isoformat(timespec="seconds"), "question": req.question,
+              "entreprise_id": req.entreprise_id}
+    try:
+        reponse = answer_question(req)
+    except HTTPException as exc:  # ex. Ollama injoignable : on garde la trace de l'échec
+        log_session({**entree, "reponse": None, "erreur": exc.detail,
+                     "temps_s": round(time.perf_counter() - debut, 2), "sources": []})
+        raise
+    log_session({**entree, "reponse": reponse.answer, "temps_s": round(time.perf_counter() - debut, 2),
+                 "sources": [s.chapter for s in reponse.sources]})
+    return reponse
+
+
+def answer_question(req: AskRequest) -> AskResponse:
+    """Construit la réponse de /ask : passages trouvés + faits vérifiés + texte du LLM."""
     if re.search(r"pitch", knowledge.normalize(req.question)):
         cible = req.entreprise_id or next((e["id"] for s in kn().sections_for(req.question) if s["entreprise"]
                                            for e in kn().entreprises.values() if e["nom"] == s["entreprise"]), None)

@@ -240,6 +240,9 @@ curl -X POST http://127.0.0.1:8000/ask -H "Content-Type: application/json" \
 
 Erreurs : `404` si `entreprise_id` est inconnu, `422` si `question` est vide, `502` si Ollama ne répond pas.
 
+Chaque appel (réussi ou en erreur) ajoute une ligne au journal `logs/sessions.jsonl` côté serveur (date, question,
+réponse, temps, sources), pour le test utilisateur. Cela ne change pas la réponse renvoyée au front.
+
 ### `POST /voice/transcribe`
 
 Bonus : transcrit un message vocal en texte (`faster-whisper`, en local). Le fichier audio est envoyé **brut** dans

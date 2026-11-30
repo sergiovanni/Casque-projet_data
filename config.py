@@ -34,5 +34,8 @@ ASK_HISTORY = int(os.getenv("ASK_HISTORY", "6"))  # derniers messages de l'histo
 #   CORS_ORIGINS="https://copilot.exemple.fr,https://autre-front.fr"
 CORS_ORIGINS = [o.strip() for o in os.getenv("CORS_ORIGINS", "").split(",") if o.strip()]
 
+# Journal du test utilisateur : une ligne JSON par appel à POST /ask (dossier ignoré par Git)
+LOGS_PATH = Path(os.getenv("LOGS_PATH", BASE_DIR / "logs" / "sessions.jsonl"))
+
 # Alertes de veille (créées depuis l'application)
 ALERTS_PATH = Path(os.getenv("ALERTS_PATH", BASE_DIR / "alerts.json"))

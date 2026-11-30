@@ -29,6 +29,7 @@ def client(monkeypatch, tmp_path, appels_llm):
     monkeypatch.setattr(rag, "chat", faux_chat)
     monkeypatch.setattr(rag, "search", lambda question, top_k, entreprise=None: [])  # pas de base vectorielle
     monkeypatch.setattr(config, "ALERTS_PATH", tmp_path / "alerts.json")
+    monkeypatch.setattr(config, "LOGS_PATH", tmp_path / "logs" / "sessions.jsonl")  # pas de journal réel pendant les tests
     api.SESSIONS.clear()
     return TestClient(api.app)
 

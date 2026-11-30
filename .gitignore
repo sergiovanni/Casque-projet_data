@@ -24,3 +24,6 @@ Thumbs.db
 # Données locales de l'application
 alerts.json
 rapport_eval.md
+
+# Journal du test utilisateur (contient les questions des testeurs)
+logs/
