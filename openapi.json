@@ -1,0 +1,898 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Givaudan AI Sales Copilot API",
+    "description": "Copilote du commercial Jordan Dubois : **Assistant** (/ask, /pitch), **prospection** (/prospects), **Digital Twin** pour s'entraîner (/twin/start, /twin/message) et **Coach** (/coach/evaluate). Les chiffres (scores, remises, températures) sont vérifiés par du code Python, pas par le LLM.",
+    "version": "3.0.0"
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "tags": [
+          "système"
+        ],
+        "summary": "Health",
+        "description": "Vérifie Ollama et le nombre de morceaux indexés.",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/prompts": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Bibliotheque Prompts",
+        "description": "Liste fixe de questions par catégorie (préparation, pendant le RDV, entraînement, prospection).",
+        "operationId": "bibliotheque_prompts_prompts_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/search": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Search",
+        "description": "Passages retrouvés seulement (sans LLM), pour déboguer.",
+        "operationId": "search_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/Source"
+                  },
+                  "type": "array",
+                  "title": "Response Search Search Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ask": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Ask",
+        "description": "**Mode Assistant** : préparer un RDV, répondre en direct, piloter, prospecter. Avec `entreprise_id`, la recherche est filtrée.",
+        "operationId": "ask_ask_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AskResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/voice/transcribe": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Voice Transcribe",
+        "description": "Bonus : audio -> texte, avec `faster-whisper` en local. Envoyer le fichier audio brut dans le corps de la requête.",
+        "operationId": "voice_transcribe_voice_transcribe_post",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/attach": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Attach",
+        "description": "Le bouton « Attach » est hors périmètre du hackathon.",
+        "operationId": "attach_attach_post",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/prospects/search": {
+      "post": {
+        "tags": [
+          "prospection"
+        ],
+        "summary": "Prospects Search",
+        "description": "Écran 1 — prospects cosmétiques triés par score (calculé par du code Python, jamais par l'IA).\n\nLa requête ne sert qu'à filtrer si elle nomme un segment précis (bébé, solaire, homme, recharge...).\nSinon, tous les prospects sont classés. Le résultat est le même à chaque appel.",
+        "operationId": "prospects_search_prospects_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProspectSearchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/prospects/{prospect_id}": {
+      "get": {
+        "tags": [
+          "prospection"
+        ],
+        "summary": "Prospect Detail",
+        "description": "Écrans 2 et 3 — fiche détaillée, « Pourquoi cette entreprise ? » et détail du score.",
+        "operationId": "prospect_detail_prospects__prospect_id__get",
+        "parameters": [
+          {
+            "name": "prospect_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Prospect Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/pitch": {
+      "post": {
+        "tags": [
+          "prospection"
+        ],
+        "summary": "Pitch",
+        "description": "Pitch avec la méthode CAP, adapté au profil DISC du contact et basé sur les produits adaptés.",
+        "operationId": "pitch_pitch_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PitchRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/alerts": {
+      "get": {
+        "tags": [
+          "alertes"
+        ],
+        "summary": "List Alerts",
+        "operationId": "list_alerts_alerts_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "alertes"
+        ],
+        "summary": "Create Alert",
+        "description": "Crée une alerte : une entreprise (client ou prospect) et un type de signal listé dans « Alertes de veille ».",
+        "operationId": "create_alert_alerts_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AlertRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/clients": {
+      "get": {
+        "tags": [
+          "menus"
+        ],
+        "summary": "Clients",
+        "operationId": "clients_clients_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/clients/{client_id}": {
+      "get": {
+        "tags": [
+          "menus"
+        ],
+        "summary": "Client Detail",
+        "operationId": "client_detail_clients__client_id__get",
+        "parameters": [
+          {
+            "name": "client_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Client Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/insights": {
+      "get": {
+        "tags": [
+          "menus"
+        ],
+        "summary": "Insights",
+        "operationId": "insights_insights_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/solutions": {
+      "get": {
+        "tags": [
+          "menus"
+        ],
+        "summary": "Solutions",
+        "operationId": "solutions_solutions_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/twin/start": {
+      "post": {
+        "tags": [
+          "twin"
+        ],
+        "summary": "Twin Start",
+        "description": "Le LLM joue le client. Le profil est chargé en entier par nom (jamais par recherche vectorielle).",
+        "operationId": "twin_start_twin_start_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TwinStartRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/twin/message": {
+      "post": {
+        "tags": [
+          "twin"
+        ],
+        "summary": "Twin Message",
+        "description": "Le commercial parle ; le Twin répond. L'historique est gardé en mémoire (8 derniers échanges envoyés au LLM).",
+        "operationId": "twin_message_twin_message_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TwinMessageRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/coach/evaluate": {
+      "post": {
+        "tags": [
+          "coach"
+        ],
+        "summary": "Coach Evaluate",
+        "description": "Note la simulation avec la grille. Les infractions sont détectées par `rules.detect_infractions`\n(code Python) et plafonnent la note « règles » : le LLM ne peut pas les contredire.",
+        "operationId": "coach_evaluate_coach_evaluate_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvaluateRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AlertRequest": {
+        "properties": {
+          "entreprise_id": {
+            "type": "string",
+            "title": "Entreprise Id",
+            "examples": [
+              "atelier-verdane"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "title": "Type",
+            "examples": [
+              "fin d'un contrat exclusif"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "entreprise_id",
+          "type"
+        ],
+        "title": "AlertRequest"
+      },
+      "AskRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Question",
+            "examples": [
+              "Prépare mon rendez-vous du 3 décembre avec la Laiterie des Pyrénées."
+            ]
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/Message"
+            },
+            "type": "array",
+            "title": "History",
+            "description": "Échanges précédents du chat (facultatif)"
+          },
+          "entreprise_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entreprise Id",
+            "description": "Limite la recherche à un client ou prospect",
+            "examples": [
+              "capilla-nova"
+            ]
+          },
+          "top_k": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Top K",
+            "description": "Nombre de passages retrouvés par similarité",
+            "default": 5
+          }
+        },
+        "type": "object",
+        "required": [
+          "question"
+        ],
+        "title": "AskRequest"
+      },
+      "AskResponse": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "answer": {
+            "type": "string",
+            "title": "Answer"
+          },
+          "model": {
+            "type": "string",
+            "title": "Model"
+          },
+          "faits_verifies": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Faits Verifies",
+            "description": "Faits calculés par programme et donnés au LLM"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/Source"
+            },
+            "type": "array",
+            "title": "Sources"
+          }
+        },
+        "type": "object",
+        "required": [
+          "question",
+          "answer",
+          "model",
+          "faits_verifies",
+          "sources"
+        ],
+        "title": "AskResponse"
+      },
+      "EvaluateRequest": {
+        "properties": {
+          "session_id": {
+            "type": "string",
+            "title": "Session Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "session_id"
+        ],
+        "title": "EvaluateRequest"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Message": {
+        "properties": {
+          "role": {
+            "type": "string",
+            "enum": [
+              "user",
+              "assistant"
+            ],
+            "title": "Role"
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Content"
+          }
+        },
+        "type": "object",
+        "required": [
+          "role",
+          "content"
+        ],
+        "title": "Message"
+      },
+      "PitchRequest": {
+        "properties": {
+          "entreprise_id": {
+            "type": "string",
+            "title": "Entreprise Id",
+            "examples": [
+              "capilla-nova"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "entreprise_id"
+        ],
+        "title": "PitchRequest"
+      },
+      "ProspectSearchRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query",
+            "default": "",
+            "examples": [
+              "Trouve-moi 10 marques de cosmétiques françaises qui pourraient avoir besoin de nouvelles fragrances"
+            ]
+          },
+          "limit": {
+            "type": "integer",
+            "maximum": 50.0,
+            "minimum": 1.0,
+            "title": "Limit",
+            "default": 10
+          }
+        },
+        "type": "object",
+        "title": "ProspectSearchRequest"
+      },
+      "Source": {
+        "properties": {
+          "chapter": {
+            "type": "string",
+            "title": "Chapter"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Score",
+            "description": "Similarité cosinus (1 = identique). Vide si le passage a été ajouté parce que la question nomme cette entreprise, cette personne ou ce produit."
+          }
+        },
+        "type": "object",
+        "required": [
+          "chapter",
+          "text"
+        ],
+        "title": "Source"
+      },
+      "TwinMessageRequest": {
+        "properties": {
+          "session_id": {
+            "type": "string",
+            "title": "Session Id"
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Message",
+            "examples": [
+              "Bonjour Monsieur Etchegaray, parlons du retard de mars."
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "session_id",
+          "message"
+        ],
+        "title": "TwinMessageRequest"
+      },
+      "TwinStartRequest": {
+        "properties": {
+          "entreprise_id": {
+            "type": "string",
+            "title": "Entreprise Id",
+            "examples": [
+              "laiterie-des-pyrenees"
+            ]
+          },
+          "contact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Contact",
+            "description": "Nom du contact à jouer (sinon le premier de l'entreprise)",
+            "examples": [
+              "Hélène Bordes"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "entreprise_id"
+        ],
+        "title": "TwinStartRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}
