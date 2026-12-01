@@ -135,6 +135,7 @@ python eval_questions.py
 python eval_questions.py --limit 5
 python eval_questions.py --only "Axe 02"
 python eval_questions.py --url http://127.0.0.1:8010
+python eval_questions.py --set strategiques   # 20 questions de data/questions_strategiques.json -> reports/eval_strategiques.md
 ```
 
 Le script écrit `rapport_eval.md`. Son taux de réussite est un indicateur automatique fondé sur la
