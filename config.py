@@ -39,3 +39,6 @@ LOGS_PATH = Path(os.getenv("LOGS_PATH", BASE_DIR / "logs" / "sessions.jsonl"))
 
 # Alertes de veille (créées depuis l'application)
 ALERTS_PATH = Path(os.getenv("ALERTS_PATH", BASE_DIR / "alerts.json"))
+
+# Fiches des marques réelles du prototype (servies telles quelles par GET /marques)
+MARQUES_PATH = Path(os.getenv("MARQUES_PATH", BASE_DIR / "data" / "marques.json"))

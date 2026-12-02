@@ -107,6 +107,8 @@ Le classement des prospects est calculé par le code Python ; le LLM ne calcule 
 | `GET /clients/{client_id}` | Identifiant dans le chemin | Fiche du client, texte de la fiche et comptes rendus. `404` si l'identifiant ne correspond pas à un client. |
 | `GET /insights` | Aucune | `{tendances, veille, alertes_recommandees, alertes}`. |
 | `GET /solutions` | Aucune | Liste des produits avec code, nom, division, dosage, température maximale, allergènes, prix et certifications. |
+| `GET /marques` | Aucune | Les 9 marques réelles du prototype, triées par score : `rang`, `id`, `nom`, `region`, `tags`, `description_courte`, `score`, `niveau_detail`, `dans_filtre_francaises`. Sans IA. |
+| `GET /marques/{marque_id}` | Identifiant dans le chemin | Fiche complète de la marque, telle que dans `data/marques.json`. `404` si l'identifiant est inconnu. |
 
 ### Digital Twin et Coach
 
@@ -537,6 +539,55 @@ curl http://127.0.0.1:8000/solutions
   },
   "…"
 ]
+```
+
+### `GET /marques`
+
+Écran « Liste » des marques réelles (données de `data/marques.json`, sans IA). Triées par `score` décroissant, puis
+par nom. `dans_filtre_francaises` est `false` pour une marque étrangère (ex. MÁDARA). Chaque information porte un
+`statut` : `réel` (fait public avec ses sources), `simulé` (proposition de l'outil) ou `à vérifier` (à ne pas afficher comme un fait).
+
+```bash
+curl http://127.0.0.1:8000/marques
+```
+
+```json
+[
+  {
+    "rang": 1,
+    "id": "endro",
+    "nom": "Endro Cosmétiques",
+    "region": "Bretagne",
+    "tags": ["Bretagne", "Bio et naturel"],
+    "description_courte": {"texte": "Cosmétiques bio fabriqués à Lannion : …", "statut": "réel", "sources": ["…"]},
+    "score": 68,
+    "niveau_detail": "complet",
+    "dans_filtre_francaises": true
+  },
+  "…"
+]
+```
+
+### `GET /marques/{marque_id}`
+
+Fiche complète d'une marque, telle qu'écrite dans `data/marques.json` : identité, vue d'ensemble, tendances, signaux,
+produits Givaudan adaptés, contact (rôle seulement), score et son détail. `404` si l'identifiant est inconnu
+(les identifiants sont ceux de `GET /marques` : `endro`, `oden`, `la-canopee`…).
+
+```bash
+curl http://127.0.0.1:8000/marques/endro
+```
+
+```json
+{
+  "id": "endro",
+  "nom": "Endro Cosmétiques",
+  "niveau_detail": "complet",
+  "signaux": [{"titre": "Nouvelle identité et 9 produits reformulés", "statut": "réel", "sources": ["…"], "…": "…"}],
+  "contact": {"role": "Responsable R&D / développement produit", "nom": null, "…": "…"},
+  "score": {"total": 68, "details": ["…"], "donnees_score": "lancement 25 ; … Score total : 68/100."},
+  "…": "…"
+}
 ```
 
 ### `POST /twin/start`

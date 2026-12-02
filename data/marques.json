@@ -1,0 +1,1321 @@
+{
+  "meta": {
+    "genere_le": "2026-12-02",
+    "nb_marques": 9,
+    "legende_statuts": {
+      "réel": "fait public vérifié, avec sa source et la date de consultation",
+      "simulé": "proposition de notre outil (angles, questions, produits du catalogue fictif, score calculé)",
+      "à vérifier": "information non trouvée : ne pas l'afficher comme un fait"
+    },
+    "regles": [
+      "Ne jamais afficher un fait sans source sur une vraie marque.",
+      "Le score est calculé par la grille (scoring.py), jamais par l'IA.",
+      "Pas de nom de contact inventé : afficher le rôle et « contact à identifier »."
+    ],
+    "classement": [
+      {
+        "rang": 1,
+        "id": "endro",
+        "nom": "Endro Cosmétiques",
+        "score": 68,
+        "dans_filtre_francaises": true
+      },
+      {
+        "rang": 2,
+        "id": "oden",
+        "nom": "Oden",
+        "score": 58,
+        "dans_filtre_francaises": true
+      },
+      {
+        "rang": 3,
+        "id": "madara",
+        "nom": "MÁDARA",
+        "score": 43,
+        "dans_filtre_francaises": false
+      },
+      {
+        "rang": 4,
+        "id": "la-canopee",
+        "nom": "La Canopée",
+        "score": 38,
+        "dans_filtre_francaises": true
+      },
+      {
+        "rang": 5,
+        "id": "alphanova",
+        "nom": "Alphanova",
+        "score": 33,
+        "dans_filtre_francaises": true
+      },
+      {
+        "rang": 6,
+        "id": "bivouak",
+        "nom": "Bivouak",
+        "score": 33,
+        "dans_filtre_francaises": true
+      },
+      {
+        "rang": 7,
+        "id": "comme-avant",
+        "nom": "Comme Avant",
+        "score": 33,
+        "dans_filtre_francaises": true
+      },
+      {
+        "rang": 8,
+        "id": "laboratoires-de-biarritz",
+        "nom": "Laboratoires de Biarritz",
+        "score": 33,
+        "dans_filtre_francaises": true
+      },
+      {
+        "rang": 9,
+        "id": "pulpe-de-vie",
+        "nom": "Pulpe de Vie",
+        "score": 33,
+        "dans_filtre_francaises": true
+      }
+    ]
+  },
+  "marques": [
+    {
+      "id": "endro",
+      "nom": "Endro Cosmétiques",
+      "niveau_detail": "complet",
+      "pays": "France",
+      "ville": "Lannion",
+      "region": "Bretagne",
+      "dans_filtre_francaises": true,
+      "site": "https://www.endro-cosmetiques.com",
+      "description_courte": {
+        "texte": "Cosmétiques bio fabriqués à Lannion : soins du visage et du corps, déodorants, shampoings solides et dentifrices.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Atida — Endro (fabrication assurée en interne)",
+            "url": "https://atida.fr/brand/endro.html",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Cosmébio — marques labellisées : Endro",
+            "url": "https://www.cosmebio.org/en/cosmebio-label/brands-carrying-cosmebio-label/endro/endro-cosmetiques-2789",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "Bretagne",
+        "Bio et naturel"
+      ],
+      "identite": {
+        "texte": "Marque fondée en 2019 à Lannion par Marion Le Goualher (directrice générale) et Boris Le Goffic (président). Formulation, production et conditionnement assurés en interne. Le groupe (LG Groupe) comprend aussi le fabricant à façon Laboratoire Kalon, créé en 2022.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Le Journal des Entreprises — Endro Cosmétiques, en forte croissance, investit et cible les pharmacies",
+            "url": "https://www.lejournaldesentreprises.com/article/endro-cosmetiques-en-forte-croissance-investit-et-cible-les-pharmacies-2102473",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Atida — Endro (fabrication assurée en interne)",
+            "url": "https://atida.fr/brand/endro.html",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "vue_ensemble": {
+        "secteur": {
+          "texte": "Cosmétique (soin et hygiène)",
+          "statut": "réel"
+        },
+        "marches": {
+          "texte": "France (pharmacies, magasins bio, en ligne) et international",
+          "statut": "réel",
+          "sources": [
+            {
+              "titre": "Endro — blog (croissance, prix pharmacie 2025)",
+              "url": "https://www.endro-cosmetiques.com/en/blogs/nos-petites-histoires?page=2",
+              "consulte_le": "2026-12-02"
+            },
+            {
+              "titre": "Le Journal des Entreprises — Endro Cosmétiques, en forte croissance, investit et cible les pharmacies",
+              "url": "https://www.lejournaldesentreprises.com/article/endro-cosmetiques-en-forte-croissance-investit-et-cible-les-pharmacies-2102473",
+              "consulte_le": "2026-12-02"
+            }
+          ],
+          "note": "Le Figma indique « Europe, Asie » : non vérifié, à ne pas afficher sans source."
+        },
+        "positionnement": {
+          "texte": "Naturel et bio, accessible, fabrication intégrée",
+          "statut": "réel"
+        },
+        "resume": {
+          "texte": "Endro développe des soins du visage, du corps et des cheveux 100 % d'origine naturelle, certifiés bio, fabriqués dans son propre atelier à Lannion. La marque a refondu son identité en 2026 et vise fortement les pharmacies.",
+          "statut": "réel",
+          "sources": [
+            {
+              "titre": "Endro — Notre nouvelle identité",
+              "url": "https://www.endro-cosmetiques.com/en/pages/notre-nouvelle-identite",
+              "consulte_le": "2026-12-02"
+            },
+            {
+              "titre": "Le Journal des Entreprises — Endro Cosmétiques, en forte croissance, investit et cible les pharmacies",
+              "url": "https://www.lejournaldesentreprises.com/article/endro-cosmetiques-en-forte-croissance-investit-et-cible-les-pharmacies-2102473",
+              "consulte_le": "2026-12-02"
+            }
+          ]
+        },
+        "ce_que_cela_peut_ouvrir": {
+          "texte": "Accompagner les reformulations 2026 avec des parfums discrets, cohérents avec le 100 % d'origine naturelle.",
+          "statut": "simulé"
+        }
+      },
+      "a_approfondir": [
+        {
+          "titre": "Refonte de la gamme en 2026",
+          "question": "Quels produits restent à reformuler, et selon quel calendrier ?",
+          "statut": "simulé"
+        },
+        {
+          "titre": "Place du parfum dans les soins",
+          "question": "Quelle expérience sensorielle souhaitez-vous associer à vos soins reformulés ?",
+          "statut": "simulé"
+        }
+      ],
+      "tendances": [
+        {
+          "tendance": "Naturalité et transparence",
+          "ce_qui_evolue": "Formules 100 % d'origine naturelle, certifiées bio",
+          "angle": "Une signature olfactive subtile, compatible avec les exigences bio",
+          "statut": "simulé"
+        },
+        {
+          "tendance": "Responsabilité",
+          "ce_qui_evolue": "Passage à l'aluminium et fin de la consigne en 2026",
+          "angle": "Des parfums stables dans les nouveaux emballages",
+          "statut": "simulé"
+        },
+        {
+          "tendance": "Efficacité en pharmacie",
+          "ce_qui_evolue": "Sérums et crèmes anti-âge primés en 2025, forte présence en pharmacie",
+          "angle": "Un parfum qui renforce la perception d'efficacité sans gêner les peaux sensibles",
+          "statut": "simulé"
+        }
+      ],
+      "question_ouverte": {
+        "texte": "« Quelle expérience souhaitez-vous faire ressentir à vos clients ? »",
+        "statut": "simulé"
+      },
+      "produits_positionnement": {
+        "offre": {
+          "titre": "Une gamme complète, fabriquée en interne",
+          "texte": "Crèmes et sérums visage, soins du corps, déodorants, shampoings solides et dentifrices.",
+          "statut": "réel",
+          "sources": [
+            {
+              "titre": "Atida — Endro (fabrication assurée en interne)",
+              "url": "https://atida.fr/brand/endro.html",
+              "consulte_le": "2026-12-02"
+            }
+          ]
+        },
+        "chiffres_cles": [
+          {
+            "valeur": "100 %",
+            "libelle": "d'ingrédients d'origine naturelle",
+            "statut": "réel",
+            "sources": [
+              {
+                "titre": "Endro — Notre nouvelle identité",
+                "url": "https://www.endro-cosmetiques.com/en/pages/notre-nouvelle-identite",
+                "consulte_le": "2026-12-02"
+              }
+            ]
+          },
+          {
+            "valeur": "Cosmébio",
+            "libelle": "marque labellisée bio",
+            "statut": "réel",
+            "sources": [
+              {
+                "titre": "Cosmébio — marques labellisées : Endro",
+                "url": "https://www.cosmebio.org/en/cosmebio-label/brands-carrying-cosmebio-label/endro/endro-cosmetiques-2789",
+                "consulte_le": "2026-12-02"
+              }
+            ],
+            "note": "Le Figma indique « Cosmos Organic » : le label vérifié est Cosmébio."
+          },
+          {
+            "valeur": "Lannion",
+            "libelle": "fabrication dans son propre atelier",
+            "statut": "réel",
+            "sources": [
+              {
+                "titre": "Atida — Endro (fabrication assurée en interne)",
+                "url": "https://atida.fr/brand/endro.html",
+                "consulte_le": "2026-12-02"
+              }
+            ]
+          }
+        ],
+        "valeurs": {
+          "texte": "Naturalité · Transparence · Engagement environnemental",
+          "statut": "réel",
+          "sources": [
+            {
+              "titre": "Endro — Notre nouvelle identité",
+              "url": "https://www.endro-cosmetiques.com/en/pages/notre-nouvelle-identite",
+              "consulte_le": "2026-12-02"
+            }
+          ]
+        }
+      },
+      "signaux": [
+        {
+          "categorie": "Évolution de gamme",
+          "titre": "Nouvelle identité et 9 produits reformulés",
+          "date": "2026 (date exacte non indiquée, à confirmer)",
+          "statut": "réel",
+          "resume": "Nouvelle identité plus « experte », fin de la consigne, emballages changés sur 14 produits (dont des tubes en aluminium) et 9 reformulations, dont une crème éclat au « parfum délicat ».",
+          "sources": [
+            {
+              "titre": "Endro — Notre nouvelle identité",
+              "url": "https://www.endro-cosmetiques.com/en/pages/notre-nouvelle-identite",
+              "consulte_le": "2026-12-02"
+            }
+          ],
+          "pourquoi_utile": "Une marque qui reformule est ouverte à revoir ses ingrédients, dont le parfum.",
+          "pourquoi_statut": "simulé",
+          "question": "Quels produits allez-vous encore faire évoluer en 2027 ?",
+          "question_statut": "simulé"
+        },
+        {
+          "categorie": "Croissance",
+          "titre": "Forte croissance et cible pharmacie",
+          "date": "2024",
+          "statut": "réel",
+          "resume": "Le groupe a presque triplé son chiffre d'affaires en deux ans et vise les pharmacies ; 140 nouveaux produits en 2023, dont 18 sous la marque Endro.",
+          "sources": [
+            {
+              "titre": "Le Journal des Entreprises — Endro Cosmétiques, en forte croissance, investit et cible les pharmacies",
+              "url": "https://www.lejournaldesentreprises.com/article/endro-cosmetiques-en-forte-croissance-investit-et-cible-les-pharmacies-2102473",
+              "consulte_le": "2026-12-02"
+            }
+          ],
+          "pourquoi_utile": "Un rythme de lancement élevé demande des partenaires capables de livrer vite.",
+          "pourquoi_statut": "simulé",
+          "question": "Combien de lancements prévoyez-vous l'an prochain ?",
+          "question_statut": "simulé"
+        }
+      ],
+      "avant_contact": {
+        "angle": {
+          "texte": "Une expérience sensorielle en accord avec la naturalité et l'accessibilité de la marque.",
+          "statut": "simulé"
+        },
+        "question": {
+          "texte": "« Quelle place souhaitez-vous donner au parfum dans vos prochains soins ? »",
+          "statut": "simulé"
+        },
+        "elements_a_confirmer": {
+          "texte": "Calendrier des reformulations, contraintes du label bio, interlocuteur R&D, sources des signaux.",
+          "statut": "simulé"
+        }
+      },
+      "contact": {
+        "role": "Responsable R&D / développement produit",
+        "nom": null,
+        "note": "Contact à identifier (site, LinkedIn). Dirigeants publics : Marion Le Goualher (DG) et Boris Le Goffic (président).",
+        "statut": "réel pour les dirigeants, à identifier pour le contact R&D"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [
+          "FB-155",
+          "FB-031"
+        ],
+        "texte": "FB-155 Thé Blanc Pur (soin visage très léger, sans allergène à déclarer) ; FB-031 Fleur d'Oranger Pure (crèmes).",
+        "statut": "simulé (catalogue fictif du hackathon)"
+      },
+      "score": {
+        "total": 68,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 25,
+            "maximum": 25,
+            "justification": "refonte de gamme 2026 (nouvelle identité, 9 reformulations) ; date exacte à confirmer"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "naturel"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 10,
+            "maximum": 10,
+            "justification": "chiffre d'affaires du groupe presque triplé en deux ans (croissance > 20 %/an)"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 10,
+            "maximum": 10,
+            "justification": "FB-155 Thé Blanc Pur"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 25 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 10 ; produit adapté 10 ; porte d'entrée 0. Score total : 68/100."
+      }
+    },
+    {
+      "id": "oden",
+      "nom": "Oden",
+      "niveau_detail": "liste",
+      "pays": "France",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "dans_filtre_francaises": true,
+      "description_courte": {
+        "texte": "Soins du visage et du corps à base d'huiles végétales cultivées par des agriculteurs français.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Marques de France — Oden",
+            "url": "https://www.marques-de-france.fr/listing/oden/",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "France",
+        "Botanique"
+      ],
+      "signaux": [
+        {
+          "categorie": "Lancement",
+          "titre": "Nouvelle crème repulpante à la criste marine bretonne",
+          "date": "2026-11-16",
+          "statut": "réel",
+          "resume": "Crème construite autour d'un actif botanique breton présenté comme alternative au rétinol.",
+          "sources": [
+            {
+              "titre": "Paris Select Book — Oden mise sur la criste marine bretonne (16/11/2026)",
+              "url": "https://www.parisselectbook.com/2026/11/16/la-marque-francaise-oden-mise-sur-la-criste-marine-bretonne-pour-lisser-la-peau-sans-retinol/",
+              "consulte_le": "2026-12-02"
+            }
+          ],
+          "pourquoi_utile": "Un lancement récent montre une gamme en mouvement.",
+          "pourquoi_statut": "simulé",
+          "question": "Quelle place le parfum a-t-il dans vos nouveaux soins ?",
+          "question_statut": "simulé"
+        }
+      ],
+      "contact": {
+        "role": "Responsable R&D",
+        "nom": null,
+        "note": "Contact à identifier.",
+        "statut": "à identifier"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [
+          "FB-155"
+        ],
+        "texte": "FB-155 Thé Blanc Pur (soin visage léger).",
+        "statut": "simulé (catalogue fictif du hackathon)"
+      },
+      "score": {
+        "total": 58,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 25,
+            "maximum": 25,
+            "justification": "lancement d'une crème repulpante (novembre 2026)"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "naturel"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 0,
+            "maximum": 10,
+            "justification": "chiffre d'affaires non publié (à vérifier)"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 10,
+            "maximum": 10,
+            "justification": "FB-155 Thé Blanc Pur"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 25 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 0 ; produit adapté 10 ; porte d'entrée 0. Score total : 58/100."
+      }
+    },
+    {
+      "id": "madara",
+      "nom": "MÁDARA",
+      "niveau_detail": "liste",
+      "pays": "Lettonie",
+      "ville": "Riga",
+      "region": "Lettonie",
+      "dans_filtre_francaises": false,
+      "description_courte": {
+        "texte": "Soins bio et naturels inspirés des plantes nordiques, fabriqués dans sa propre usine à Riga (Lettonie).",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "MÁDARA — About us",
+            "url": "https://us.madaracosmetics.com/pages/about-us",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Wikipedia — Madara Cosmetics (CA 2025)",
+            "url": "https://en.wikipedia.org/wiki/Madara_Cosmetics",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "Lettonie",
+        "Bio – nordique"
+      ],
+      "signaux": [],
+      "contact": {
+        "role": "Responsable R&D",
+        "nom": null,
+        "note": "Contact à identifier.",
+        "statut": "à identifier"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [
+          "FB-155"
+        ],
+        "texte": "FB-155 Thé Blanc Pur.",
+        "statut": "simulé (catalogue fictif du hackathon)"
+      },
+      "score": {
+        "total": 43,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 0,
+            "maximum": 25,
+            "justification": "aucun lancement récent vérifié"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "naturel"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 10,
+            "maximum": 10,
+            "justification": "23,2 M€ de chiffre d'affaires (2025)"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 10,
+            "maximum": 10,
+            "justification": "FB-155 Thé Blanc Pur"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 10 ; produit adapté 10 ; porte d'entrée 0. Score total : 43/100."
+      },
+      "note": "Marque lettone : hors de la recherche « marques françaises ». À retirer de cette liste ou à remplacer."
+    },
+    {
+      "id": "la-canopee",
+      "nom": "La Canopée",
+      "niveau_detail": "detaille",
+      "pays": "France",
+      "ville": "Grasse",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "dans_filtre_francaises": true,
+      "site": null,
+      "description_courte": {
+        "texte": "Soins du visage 100 % d'origine naturelle et vegan, fabriqués dans son atelier à Grasse.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Le Journal des Entreprises — interview La Canopée",
+            "url": "https://www.lejournaldesentreprises.com/article/la-canopee-lexpertise-en-chimie-verte-va-aller-grandissant-on-ne-peut-pas-revenir-en-arriere-1106357",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Presse Agence — Juliette Munoz, Fast Beauty",
+            "url": "https://presseagence.fr/paris-juliette-munoz-fast-beauty-lurgence-de-faire-le-bon-choix/",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "Grasse",
+        "Naturel et vegan"
+      ],
+      "identite": {
+        "texte": "Marque fondée à Grasse en 2017 par Cécile et Juliette, issues de la culture locale des plantes et du parfum. Fabrication en interne dans son atelier grassois ; une partie des références est labellisée bio.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Le Journal des Entreprises — interview La Canopée",
+            "url": "https://www.lejournaldesentreprises.com/article/la-canopee-lexpertise-en-chimie-verte-va-aller-grandissant-on-ne-peut-pas-revenir-en-arriere-1106357",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Presse Agence — Juliette Munoz, Fast Beauty",
+            "url": "https://presseagence.fr/paris-juliette-munoz-fast-beauty-lurgence-de-faire-le-bon-choix/",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Greenweez — La Canopée",
+            "url": "https://www.greenweez.com/marque/la-canopee",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "vue_ensemble": {
+        "secteur": {
+          "texte": "Cosmétique (soin du visage)",
+          "statut": "réel"
+        },
+        "marches": {
+          "texte": "France (magasins bio, en ligne)",
+          "statut": "réel",
+          "sources": [
+            {
+              "titre": "Greenweez — La Canopée",
+              "url": "https://www.greenweez.com/marque/la-canopee",
+              "consulte_le": "2026-12-02"
+            }
+          ]
+        },
+        "positionnement": {
+          "texte": "100 % d'origine naturelle, vegan, fabriqué à Grasse",
+          "statut": "réel"
+        },
+        "resume": {
+          "texte": "La Canopée propose des soins visage, dont des soins aux fleurs méditerranéennes, fabriqués à Grasse, ville du parfum.",
+          "statut": "réel",
+          "sources": [
+            {
+              "titre": "Le Journal des Entreprises — interview La Canopée",
+              "url": "https://www.lejournaldesentreprises.com/article/la-canopee-lexpertise-en-chimie-verte-va-aller-grandissant-on-ne-peut-pas-revenir-en-arriere-1106357",
+              "consulte_le": "2026-12-02"
+            },
+            {
+              "titre": "Greenweez — La Canopée",
+              "url": "https://www.greenweez.com/marque/la-canopee",
+              "consulte_le": "2026-12-02"
+            }
+          ]
+        },
+        "ce_que_cela_peut_ouvrir": {
+          "texte": "Une marque ancrée dans la culture du parfum de Grasse : un dialogue naturel sur les notes florales.",
+          "statut": "simulé"
+        }
+      },
+      "signaux": [],
+      "signaux_note": "Aucun signal récent trouvé (recherche du 02/12/2026).",
+      "avant_contact": {
+        "angle": {
+          "texte": "Des notes florales méditerranéennes 100 % naturelles, dans l'esprit de Grasse.",
+          "statut": "simulé"
+        },
+        "question": {
+          "texte": "« Quels projets de soins préparez-vous pour l'an prochain ? »",
+          "statut": "simulé"
+        },
+        "elements_a_confirmer": {
+          "texte": "Projets en cours, volumes, fournisseur actuel de matières parfumées.",
+          "statut": "simulé"
+        }
+      },
+      "contact": {
+        "role": "Cofondatrices (formulation et direction)",
+        "nom": null,
+        "note": "Contact à identifier.",
+        "statut": "à identifier"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [
+          "FB-031"
+        ],
+        "texte": "FB-031 Fleur d'Oranger Pure (crèmes et soins visage).",
+        "statut": "simulé (catalogue fictif du hackathon)"
+      },
+      "score": {
+        "total": 38,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 0,
+            "maximum": 25,
+            "justification": "aucun signal récent trouvé"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "naturel"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 5,
+            "maximum": 10,
+            "justification": "chiffre d'affaires d'environ 1,1 M€ en 2019 (donnée ancienne)"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 10,
+            "maximum": 10,
+            "justification": "FB-031 Fleur d'Oranger Pure"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 5 ; produit adapté 10 ; porte d'entrée 0. Score total : 38/100."
+      }
+    },
+    {
+      "id": "alphanova",
+      "nom": "Alphanova",
+      "niveau_detail": "liste",
+      "pays": "France",
+      "ville": "Provence",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "dans_filtre_francaises": true,
+      "description_courte": {
+        "texte": "Soins bio pour toute la famille, fabriqués en Provence : solaires, bébé, hygiène et soins du visage.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Pharmacie La Malgue — Alphanova Santé",
+            "url": "https://www.pharmacie-lamalgue.fr/rubrique/alphanova",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Greenweez — Alphanova (brume parfumée, solaire parfumé)",
+            "url": "https://www.greenweez.com/marque/alphanova?page=4",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "Provence",
+        "Bio – famille"
+      ],
+      "signaux": [],
+      "contact": {
+        "role": "Responsable R&D",
+        "nom": null,
+        "note": "Contact à identifier.",
+        "statut": "à identifier"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [
+          "FB-112"
+        ],
+        "texte": "FB-112 Ambre Solaire Bio pour les solaires adultes.",
+        "statut": "simulé (catalogue fictif du hackathon)"
+      },
+      "score": {
+        "total": 33,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 0,
+            "maximum": 25,
+            "justification": "aucun lancement récent vérifié"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "solaire"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 0,
+            "maximum": 10,
+            "justification": "chiffre d'affaires non publié (à vérifier)"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 10,
+            "maximum": 10,
+            "justification": "FB-112 Ambre Solaire Bio (gamme solaire) ; pas de parfum pour la gamme bébé (moins de 3 ans)"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 0 ; produit adapté 10 ; porte d'entrée 0. Score total : 33/100."
+      },
+      "note": "La marque vend déjà des produits parfumés (brume cheveux et corps, spray solaire parfumé)."
+    },
+    {
+      "id": "bivouak",
+      "nom": "Bivouak",
+      "niveau_detail": "liste",
+      "pays": "France",
+      "ville": "Bordeaux",
+      "region": "Nouvelle-Aquitaine",
+      "dans_filtre_francaises": true,
+      "description_courte": {
+        "texte": "Soins naturels et bio pour hommes, créés en 2015, aujourd'hui basés à Bordeaux.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Outside — Bivouak, marque aujourd'hui bordelaise",
+            "url": "https://www.outside.fr/bivouak-les-cosmetiques-francais-qui-pourraient-changer-votre-facon-de-voyager",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Marques de France — Bivouak",
+            "url": "https://www.marques-de-france.fr/listing/bivouak/",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "Bordeaux",
+        "Homme – naturel"
+      ],
+      "signaux": [],
+      "contact": {
+        "role": "Responsable R&D",
+        "nom": null,
+        "note": "Contact à identifier.",
+        "statut": "à identifier"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [
+          "FB-191"
+        ],
+        "texte": "FB-191 Cuir Boisé Homme (huiles à barbe, après-rasage).",
+        "statut": "simulé (catalogue fictif du hackathon)"
+      },
+      "score": {
+        "total": 33,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 0,
+            "maximum": 25,
+            "justification": "aucun lancement récent vérifié"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "homme"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 0,
+            "maximum": 10,
+            "justification": "chiffre d'affaires non publié (à vérifier)"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 10,
+            "maximum": 10,
+            "justification": "FB-191 Cuir Boisé Homme"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 0 ; produit adapté 10 ; porte d'entrée 0. Score total : 33/100."
+      },
+      "note": "Le Figma indique « Auvergne » : la marque est basée à Bordeaux. Les sources divergent sur son label bio."
+    },
+    {
+      "id": "comme-avant",
+      "nom": "Comme Avant",
+      "niveau_detail": "liste",
+      "pays": "France",
+      "ville": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "dans_filtre_francaises": true,
+      "description_courte": {
+        "texte": "Cosmétiques solides bio (savons, shampoings, déodorants) fabriqués près de Marseille, majoritairement sans parfum.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "LSA — Comme Avant se rêve en champion de la cosmétique solide",
+            "url": "https://www.lsa-conso.fr/comme-avant-se-reve-en-de-la-cosmetique-solide,457910",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Alternativi — Comme Avant (produits sans parfum)",
+            "url": "https://alternativi.fr/shop/marques/comme-avant",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Made in Marseille — l'aventure familiale Comme Avant",
+            "url": "https://madeinmarseille.net/145545-laventure-familiale-des-cosmetiques-naturels-comme-avant/",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "Marseille",
+        "Solide et bio"
+      ],
+      "signaux": [],
+      "contact": {
+        "role": "Responsable R&D",
+        "nom": null,
+        "note": "Contact à identifier.",
+        "statut": "à identifier"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [],
+        "texte": "Développement sur mesure uniquement.",
+        "statut": "simulé"
+      },
+      "score": {
+        "total": 33,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 0,
+            "maximum": 25,
+            "justification": "aucun lancement récent trouvé"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "naturel / zéro déchet"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 5,
+            "maximum": 10,
+            "justification": "environ 5 M€ de chiffre d'affaires selon la presse"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 5,
+            "maximum": 10,
+            "justification": "positionnement « sans parfum » : seulement un développement sur mesure"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 5 ; produit adapté 5 ; porte d'entrée 0. Score total : 33/100."
+      },
+      "note": "Potentiel parfum faible : la marque met en avant des produits sans parfum."
+    },
+    {
+      "id": "laboratoires-de-biarritz",
+      "nom": "Laboratoires de Biarritz",
+      "niveau_detail": "detaille",
+      "pays": "France",
+      "ville": "Biarritz",
+      "region": "Pays basque",
+      "dans_filtre_francaises": true,
+      "site": "https://www.laboratoires-biarritz.com",
+      "description_courte": {
+        "texte": "Soins solaires et dermocosmétiques bio inspirés de l'océan, à base d'algues (actif breveté Alga-Gorria®).",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Laboratoires de Biarritz — Alga-Gorria®",
+            "url": "https://www.laboratoires-biarritz.com/en/content/33-moisturisers-ocean-therapy",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Marques de France — Laboratoires de Biarritz",
+            "url": "https://www.marques-de-france.fr/listing/laboratoires-de-biarritz/",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "Pays basque",
+        "Bio – solaire"
+      ],
+      "identite": {
+        "texte": "Marque créée en 2012, avec son propre laboratoire de R&D intégré. Présente dans plus de 1 200 pharmacies et 800 magasins bio en France ; présentée comme numéro 1 français du solaire bio.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Laboratoires de Biarritz — Notre marque",
+            "url": "https://www.laboratoires-biarritz.com/en/page/6-our-brand",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Premium Beauty News — La Phocéenne de Cosmétique et Laboratoires de Biarritz",
+            "url": "https://www.premiumbeautynews.com/fr/la-phoceenne-de-cosmetique-fete,27249",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "vue_ensemble": {
+        "secteur": {
+          "texte": "Dermocosmétique et solaire",
+          "statut": "réel"
+        },
+        "marches": {
+          "texte": "France (pharmacies et magasins bio)",
+          "statut": "réel",
+          "sources": [
+            {
+              "titre": "Premium Beauty News — La Phocéenne de Cosmétique et Laboratoires de Biarritz",
+              "url": "https://www.premiumbeautynews.com/fr/la-phoceenne-de-cosmetique-fete,27249",
+              "consulte_le": "2026-12-02"
+            }
+          ]
+        },
+        "positionnement": {
+          "texte": "Bio, marin, expert du solaire",
+          "statut": "réel"
+        },
+        "resume": {
+          "texte": "Laboratoires de Biarritz conçoit des soins certifiés bio, composés à plus de 99 % d'ingrédients naturels, avec des actifs issus d'algues du Pays basque. La marque a été rachetée en mars 2026 par La Phocéenne de Cosmétique.",
+          "statut": "réel",
+          "sources": [
+            {
+              "titre": "Marques de France — Laboratoires de Biarritz",
+              "url": "https://www.marques-de-france.fr/listing/laboratoires-de-biarritz/",
+              "consulte_le": "2026-12-02"
+            },
+            {
+              "titre": "Winston & Strawn — acquisition de Laboratoires de Biarritz (16/03/2026)",
+              "url": "https://www.winston.com/en/experience/winston-advised-la-phoceenne-de-cosmetique-in-connection-with-the-acquisition-of-laboratoires-de-biarritz-69762000",
+              "consulte_le": "2026-12-02"
+            }
+          ]
+        },
+        "ce_que_cela_peut_ouvrir": {
+          "texte": "Un nouvel actionnaire qui veut accélérer : moment favorable pour proposer des parfums pour de nouvelles gammes.",
+          "statut": "simulé"
+        }
+      },
+      "signaux": [
+        {
+          "categorie": "Actionnariat",
+          "titre": "Rachat par La Phocéenne de Cosmétique",
+          "date": "2026-03 (annonce du conseil juridique le 16/03/2026)",
+          "statut": "réel",
+          "resume": "La Phocéenne de Cosmétique (Le Petit Olivier, Lovea, Laboratoires Vendôme) rachète la marque pour se développer en pharmacie et en magasin bio.",
+          "sources": [
+            {
+              "titre": "Winston & Strawn — acquisition de Laboratoires de Biarritz (16/03/2026)",
+              "url": "https://www.winston.com/en/experience/winston-advised-la-phoceenne-de-cosmetique-in-connection-with-the-acquisition-of-laboratoires-de-biarritz-69762000",
+              "consulte_le": "2026-12-02"
+            },
+            {
+              "titre": "Premium Beauty News — La Phocéenne de Cosmétique et Laboratoires de Biarritz",
+              "url": "https://www.premiumbeautynews.com/fr/la-phoceenne-de-cosmetique-fete,27249",
+              "consulte_le": "2026-12-02"
+            }
+          ],
+          "pourquoi_utile": "Un changement d'actionnaire s'accompagne souvent d'une revue des gammes et des fournisseurs.",
+          "pourquoi_statut": "simulé",
+          "question": "Quels projets l'arrivée de La Phocéenne va-t-elle accélérer ?",
+          "question_statut": "simulé"
+        }
+      ],
+      "avant_contact": {
+        "angle": {
+          "texte": "Des parfums solaires bio, stables et tolérés par les peaux sensibles.",
+          "statut": "simulé"
+        },
+        "question": {
+          "texte": "« Comment la nouvelle organisation va-t-elle faire évoluer vos gammes en 2027 ? »",
+          "statut": "simulé"
+        },
+        "elements_a_confirmer": {
+          "texte": "Nouveaux décideurs après le rachat, calendrier des gammes, exigences du label bio.",
+          "statut": "simulé"
+        }
+      },
+      "contact": {
+        "role": "Responsable R&D",
+        "nom": null,
+        "note": "Contact à identifier après le rachat.",
+        "statut": "à identifier"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [
+          "FB-112"
+        ],
+        "texte": "FB-112 Ambre Solaire Bio (certifiée COSMOS, pour huiles et laits solaires).",
+        "statut": "simulé (catalogue fictif du hackathon)"
+      },
+      "score": {
+        "total": 33,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 0,
+            "maximum": 25,
+            "justification": "aucun lancement daté de moins de 12 mois trouvé"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "solaire"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 0,
+            "maximum": 10,
+            "justification": "chiffre d'affaires de la marque non publié (à vérifier)"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 10,
+            "maximum": 10,
+            "justification": "FB-112 Ambre Solaire Bio"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 0 ; produit adapté 10 ; porte d'entrée 0. Score total : 33/100."
+      },
+      "limite_grille": "Le rachat de mars 2026 est un signal fort, mais la grille n'a pas de critère « changement d'actionnaire ou de dirigeant »."
+    },
+    {
+      "id": "pulpe-de-vie",
+      "nom": "Pulpe de Vie",
+      "niveau_detail": "liste",
+      "pays": "France",
+      "ville": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "dans_filtre_francaises": true,
+      "description_courte": {
+        "texte": "Cosmétiques bio à base de fruits et légumes déclassés achetés à des producteurs de la région.",
+        "statut": "réel",
+        "sources": [
+          {
+            "titre": "Premium Beauty News — Pulpe de Vie",
+            "url": "https://www.premiumbeautynews.com/fr/pulpe-de-vie-marque-francaise,22746",
+            "consulte_le": "2026-12-02"
+          },
+          {
+            "titre": "Le Journal des Entreprises — Pulpe de vie vise une levée de fonds (CA 3,5 M€)",
+            "url": "https://www.lejournaldesentreprises.com/article/pulpe-de-vie-vise-une-levee-de-fonds-en-septembre-2022-pour-ses-cosmetiques-1921109",
+            "consulte_le": "2026-12-02"
+          }
+        ]
+      },
+      "tags": [
+        "Provence",
+        "Bio – anti-gaspi"
+      ],
+      "signaux": [],
+      "contact": {
+        "role": "Responsable R&D",
+        "nom": null,
+        "note": "Contact à identifier.",
+        "statut": "à identifier"
+      },
+      "produits_givaudan_adaptes": {
+        "codes": [],
+        "texte": "Développement sur mesure (notes fruitées).",
+        "statut": "simulé"
+      },
+      "score": {
+        "total": 33,
+        "statut": "simulé (calculé par la grille, à partir de faits publics)",
+        "details": [
+          {
+            "critere": "lancement",
+            "points": 0,
+            "maximum": 25,
+            "justification": "aucun lancement récent trouvé"
+          },
+          {
+            "critere": "recrutement",
+            "points": 0,
+            "maximum": 15,
+            "justification": "aucune offre d'emploi R&D, formulation ou parfum vérifiée (0 par défaut)"
+          },
+          {
+            "critere": "tendance",
+            "points": 15,
+            "maximum": 15,
+            "justification": "naturel"
+          },
+          {
+            "critere": "fournisseur",
+            "points": 8,
+            "maximum": 15,
+            "justification": "aucun contrat exclusif connu"
+          },
+          {
+            "critere": "taille",
+            "points": 5,
+            "maximum": 10,
+            "justification": "3,5 M€ de chiffre d'affaires (2022)"
+          },
+          {
+            "critere": "produit adapté",
+            "points": 5,
+            "maximum": 10,
+            "justification": "notes fruitées : développement sur mesure"
+          },
+          {
+            "critere": "porte d'entrée",
+            "points": 0,
+            "maximum": 10,
+            "justification": "aucun contact identifié : à rechercher (rôle R&D / développement produit)"
+          }
+        ],
+        "donnees_score": "lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 5 ; produit adapté 5 ; porte d'entrée 0. Score total : 33/100."
+      }
+    }
+  ]
+}

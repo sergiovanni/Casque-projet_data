@@ -566,6 +566,35 @@ def solutions():
 
 
 # ----------------------------------------------------------------------------------------
+# Marques réelles du prototype (data/marques.json, servi tel quel : pas d'IA)
+# ----------------------------------------------------------------------------------------
+
+def charger_marques() -> list[dict]:
+    return json.loads(config.MARQUES_PATH.read_text(encoding="utf-8"))["marques"]
+
+
+@app.get("/marques", tags=["marques"])
+def marques():
+    """Les marques réelles, du meilleur au moins bon score (puis ordre alphabétique), avec les champs de l'écran Liste.
+    `dans_filtre_francaises` est faux pour une marque étrangère (ex. MÁDARA). Faits `réel` sourcés, `simulé` ou `à vérifier` :
+    voir le champ `statut` de chaque information."""
+    triees = sorted(charger_marques(), key=lambda m: (-m["score"]["total"], m["nom"]))
+    return [{"rang": rang, "id": m["id"], "nom": m["nom"], "region": m["region"], "tags": m["tags"],
+             "description_courte": m["description_courte"], "score": m["score"]["total"],
+             "niveau_detail": m["niveau_detail"], "dans_filtre_francaises": m["dans_filtre_francaises"]}
+            for rang, m in enumerate(triees, start=1)]
+
+
+@app.get("/marques/{marque_id}", tags=["marques"])
+def marque_detail(marque_id: str):
+    """Fiche complète d'une marque, telle qu'écrite dans `data/marques.json` (statuts et sources par champ)."""
+    marque = next((m for m in charger_marques() if m["id"] == marque_id), None)
+    if marque is None:
+        raise HTTPException(404, f"Marque « {marque_id} » introuvable. Voir GET /marques.")
+    return marque
+
+
+# ----------------------------------------------------------------------------------------
 # Simulation de rendez-vous avec un Digital Twin
 # ----------------------------------------------------------------------------------------
 

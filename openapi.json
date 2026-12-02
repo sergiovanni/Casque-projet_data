@@ -449,6 +449,67 @@
         }
       }
     },
+    "/marques": {
+      "get": {
+        "tags": [
+          "marques"
+        ],
+        "summary": "Marques",
+        "description": "Les marques réelles, du meilleur au moins bon score (puis ordre alphabétique), avec les champs de l'écran Liste.\n`dans_filtre_francaises` est faux pour une marque étrangère (ex. MÁDARA). Faits `réel` sourcés, `simulé` ou `à vérifier` :\nvoir le champ `statut` de chaque information.",
+        "operationId": "marques_marques_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/marques/{marque_id}": {
+      "get": {
+        "tags": [
+          "marques"
+        ],
+        "summary": "Marque Detail",
+        "description": "Fiche complète d'une marque, telle qu'écrite dans `data/marques.json` (statuts et sources par champ).",
+        "operationId": "marque_detail_marques__marque_id__get",
+        "parameters": [
+          {
+            "name": "marque_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Marque Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/twin/start": {
       "post": {
         "tags": [
