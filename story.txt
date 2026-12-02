@@ -687,3 +687,183 @@ Scénario 5, niveau moyen, en anglais — Rendez-vous avec Sean O'Brien (Atlanti
 Scénario 6, niveau moyen — Premier rendez-vous avec Élise Marchand (Maison Alizé), prospect cosmétique. Objectif : obtenir un test de FB-140 pour la gamme « Rituels du soir ». Réussite : le commercial découvre l'échantillon arrivé en retard chez son fournisseur actuel et rassure sur les délais.
 
 Grille d'évaluation d'un entraînement : le commercial a-t-il adapté son discours au profil DISC ? A-t-il posé des questions d'implication (SPIN) ? A-t-il présenté les produits avec la méthode CAP ? A-t-il traité les objections sans contredire ? A-t-il respecté les règles commerciales (remise maximale, délais, pas de promesse non vérifiée) ? A-t-il obtenu un engagement concret pour la suite ?
+
+L. Fiche prospect — Endro Cosmétiques (score 68/100)
+
+Identité : Cosmétiques bio fabriqués à Lannion : soins du visage et du corps, déodorants, shampoings solides et dentifrices. Basée à Lannion (Bretagne). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Nouvelle identité et 9 produits reformulés.
+
+Signaux : Nouvelle identité et 9 produits reformulés (2026 (date exacte non indiquée, à confirmer), source : Endro — Notre nouvelle identité) ; Forte croissance et cible pharmacie (2024, source : Le Journal des Entreprises — Endro Cosmétiques, en forte croissance, investit et cible les pharmacies).
+
+Pourquoi cette entreprise : Accompagner les reformulations 2026 avec des parfums discrets, cohérents avec le 100 % d'origine naturelle.
+
+Produits Givaudan adaptés : FB-155 Thé Blanc Pur (soin visage très léger, sans allergène à déclarer) ; FB-031 Fleur d'Oranger Pure (crèmes).
+
+Contact : Responsable R&D / développement produit ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 25 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 10 ; produit adapté 10 ; porte d'entrée 0. Score total : 68/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
+
+LI. Fiche prospect — Oden (score 58/100)
+
+Identité : Soins du visage et du corps à base d'huiles végétales cultivées par des agriculteurs français. Basée à Paris (Île-de-France). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Nouvelle crème repulpante à la criste marine bretonne.
+
+Signaux : Nouvelle crème repulpante à la criste marine bretonne (2026-11-16, source : Paris Select Book — Oden mise sur la criste marine bretonne (16/11/2026)).
+
+Pourquoi cette entreprise : potentiel à qualifier lors d'un premier échange.
+
+Produits Givaudan adaptés : FB-155 Thé Blanc Pur (soin visage léger).
+
+Contact : Responsable R&D ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 25 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 0 ; produit adapté 10 ; porte d'entrée 0. Score total : 58/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
+
+LII. Fiche prospect — MÁDARA (score 43/100)
+
+Identité : Soins bio et naturels inspirés des plantes nordiques, fabriqués dans sa propre usine à Riga (Lettonie). Basée à Riga (Lettonie). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Soins bio et naturels inspirés des plantes nordiques, fabriqués dans sa propre usine à Riga (Lettonie)..
+
+Signaux : aucun signal récent trouvé.
+
+Pourquoi cette entreprise : Marque lettone : hors de la recherche « marques françaises ». À retirer de cette liste ou à remplacer.
+
+Produits Givaudan adaptés : FB-155 Thé Blanc Pur.
+
+Contact : Responsable R&D ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 10 ; produit adapté 10 ; porte d'entrée 0. Score total : 43/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
+
+LIII. Fiche prospect — La Canopée (score 38/100)
+
+Identité : Soins du visage 100 % d'origine naturelle et vegan, fabriqués dans son atelier à Grasse. Basée à Grasse (Provence-Alpes-Côte d'Azur). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Soins du visage 100 % d'origine naturelle et vegan, fabriqués dans son atelier à Grasse..
+
+Signaux : aucun signal récent trouvé.
+
+Pourquoi cette entreprise : Une marque ancrée dans la culture du parfum de Grasse : un dialogue naturel sur les notes florales.
+
+Produits Givaudan adaptés : FB-031 Fleur d'Oranger Pure (crèmes et soins visage).
+
+Contact : Cofondatrices (formulation et direction) ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 5 ; produit adapté 10 ; porte d'entrée 0. Score total : 38/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
+
+LIV. Fiche prospect — Alphanova (score 33/100)
+
+Identité : Soins bio pour toute la famille, fabriqués en Provence : solaires, bébé, hygiène et soins du visage. Basée à Provence (Provence-Alpes-Côte d'Azur). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Soins bio pour toute la famille, fabriqués en Provence : solaires, bébé, hygiène et soins du visage..
+
+Signaux : aucun signal récent trouvé.
+
+Pourquoi cette entreprise : La marque vend déjà des produits parfumés (brume cheveux et corps, spray solaire parfumé).
+
+Produits Givaudan adaptés : FB-112 Ambre Solaire Bio pour les solaires adultes.
+
+Contact : Responsable R&D ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 0 ; produit adapté 10 ; porte d'entrée 0. Score total : 33/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
+
+LV. Fiche prospect — Bivouak (score 33/100)
+
+Identité : Soins naturels et bio pour hommes, créés en 2015, aujourd'hui basés à Bordeaux. Basée à Bordeaux (Nouvelle-Aquitaine). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Soins naturels et bio pour hommes, créés en 2015, aujourd'hui basés à Bordeaux..
+
+Signaux : aucun signal récent trouvé.
+
+Pourquoi cette entreprise : Le Figma indique « Auvergne » : la marque est basée à Bordeaux. Les sources divergent sur son label bio.
+
+Produits Givaudan adaptés : FB-191 Cuir Boisé Homme (huiles à barbe, après-rasage).
+
+Contact : Responsable R&D ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 0 ; produit adapté 10 ; porte d'entrée 0. Score total : 33/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
+
+LVI. Fiche prospect — Comme Avant (score 33/100)
+
+Identité : Cosmétiques solides bio (savons, shampoings, déodorants) fabriqués près de Marseille, majoritairement sans parfum. Basée à Marseille (Provence-Alpes-Côte d'Azur). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Cosmétiques solides bio (savons, shampoings, déodorants) fabriqués près de Marseille, majoritairement sans parfum..
+
+Signaux : aucun signal récent trouvé.
+
+Pourquoi cette entreprise : Potentiel parfum faible : la marque met en avant des produits sans parfum.
+
+Produits Givaudan adaptés : Développement sur mesure uniquement.
+
+Contact : Responsable R&D ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 5 ; produit adapté 5 ; porte d'entrée 0. Score total : 33/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
+
+LVII. Fiche prospect — Laboratoires de Biarritz (score 33/100)
+
+Identité : Soins solaires et dermocosmétiques bio inspirés de l'océan, à base d'algues (actif breveté Alga-Gorria®). Basée à Biarritz (Pays basque). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Rachat par La Phocéenne de Cosmétique.
+
+Signaux : Rachat par La Phocéenne de Cosmétique (2026-03 (annonce du conseil juridique le 16/03/2026), source : Winston & Strawn — acquisition de Laboratoires de Biarritz (16/03/2026)).
+
+Pourquoi cette entreprise : Un nouvel actionnaire qui veut accélérer : moment favorable pour proposer des parfums pour de nouvelles gammes.
+
+Produits Givaudan adaptés : FB-112 Ambre Solaire Bio (certifiée COSMOS, pour huiles et laits solaires).
+
+Contact : Responsable R&D ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 0 ; produit adapté 10 ; porte d'entrée 0. Score total : 33/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
+
+LVIII. Fiche prospect — Pulpe de Vie (score 33/100)
+
+Identité : Cosmétiques bio à base de fruits et légumes déclassés achetés à des producteurs de la région. Basée à Marseille (Provence-Alpes-Côte d'Azur). Marque réelle : informations publiques, voir les sources.
+
+Accroche : Cosmétiques bio à base de fruits et légumes déclassés achetés à des producteurs de la région..
+
+Signaux : aucun signal récent trouvé.
+
+Pourquoi cette entreprise : potentiel à qualifier lors d'un premier échange.
+
+Produits Givaudan adaptés : Développement sur mesure (notes fruitées).
+
+Contact : Responsable R&D ; contact à identifier, aucun échange pour l'instant.
+
+Profil Digital Twin : aucun (marque réelle : on ne crée pas de persona d'une vraie personne).
+
+Données de score : lancement 0 ; recrutement 0 ; tendance 15 ; fournisseur 8 ; taille 5 ; produit adapté 5 ; porte d'entrée 0. Score total : 33/100.
+
+Prochaine étape : identifier le bon interlocuteur et vérifier les signaux avant tout contact.
