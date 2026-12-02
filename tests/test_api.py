@@ -41,9 +41,9 @@ def test_prospects_search_renvoie_les_10_premiers(client):
                                                          "avoir besoin de nouvelles fragrances"}).json()
     assert [p["nom"] for p in r["prospects"]] == [
         "Maison Alizé", "Capilla Nova", "Lumen Derma", "Solenza", "Hommage Paris", "Ondine & Sel", "Petit Nuage",
-        "Bulle d'Écume", "Laboratoire Sources de Cambo", "Terre de Lys"]
-    assert [p["score"] for p in r["prospects"]] == [95, 93, 88, 85, 83, 80, 73, 68, 58, 53]
-    assert r["total"] == 11  # Atelier Verdane (50) est 11e
+        "Bulle d'Écume", "Endro Cosmétiques", "Laboratoire Sources de Cambo"]
+    assert [p["score"] for p in r["prospects"]] == [95, 93, 88, 85, 83, 80, 73, 68, 68, 58]
+    assert r["total"] == 20  # 11 prospects fictifs + 9 marques réelles ; Oden (58) est 11e
 
 
 def test_prospects_search_identique_a_chaque_appel(client):

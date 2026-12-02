@@ -4,9 +4,11 @@ import scoring
 
 ATTENDU = [
     ("Maison Alizé", 95), ("Capilla Nova", 93), ("Lumen Derma", 88), ("Solenza", 85), ("Hommage Paris", 83),
-    ("Ondine & Sel", 80), ("Petit Nuage", 73), ("Bulle d'Écume", 68), ("Laboratoire Sources de Cambo", 58),
-    ("Terre de Lys", 53), ("Atelier Verdane", 50),
-]
+    ("Ondine & Sel", 80), ("Petit Nuage", 73), ("Bulle d'Écume", 68), ("Endro Cosmétiques", 68),
+    ("Laboratoire Sources de Cambo", 58), ("Oden", 58), ("Terre de Lys", 53), ("Atelier Verdane", 50),
+    ("MÁDARA", 43), ("La Canopée", 38), ("Alphanova", 33), ("Bivouak", 33), ("Comme Avant", 33),
+    ("Laboratoires de Biarritz", 33), ("Pulpe de Vie", 33),
+]  # les 11 prospects fictifs, puis les 9 marques réelles (fiches L à LVIII) ; égalité de score : ordre alphabétique
 
 
 def test_classement_complet():
@@ -29,9 +31,9 @@ def test_maison_alize_perd_5_points_sur_la_porte_d_entree():
     assert sum(d["maximum"] - d["points"] for d in p["details"].values()) == 5
 
 
-def test_atelier_verdane_est_11e_a_cause_du_contrat_exclusif():
+def test_atelier_verdane_est_13e_a_cause_du_contrat_exclusif():
     p = scoring.prospect_score("atelier-verdane")
-    assert p["rang"] == 11
+    assert p["rang"] == 13  # dernier des prospects fictifs ; 11e avant l'ajout des marques réelles (Endro et Oden au-dessus)
     assert p["details"]["fournisseur"]["points"] == 0
 
 
